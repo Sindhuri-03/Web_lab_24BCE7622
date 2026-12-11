@@ -17,7 +17,7 @@
 
     <hr>
 
-    <img src="https://unsplash.com" alt="Laptop with code" width="300">
+    <img src="https://indianartideas.in/blog/landscape-art/from-brush-to-canvas-the-majesty-of-indian-landscape-art" alt="India in Art " width="300">
 
     <hr>
 
