@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Account</title>
+    <!-- This connects your CSS design file to your HTML -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- The main box centered on the page -->
+    <div class="form-container">
+        <div class="form-header">
+            <h2>Create Account</h2>
+        </div>
+
+        <form class="form-body">
+            <!-- Row 1: First Name & Last Name -->
+            <div class="row">
+                <div class="input-group">
+                    <label>First name *</label>
+                    <input type="text" placeholder="enter your first name" required>
+                </div>
+                <div class="input-group">
+                    <label>Last name</label>
+                    <input type="text" placeholder="enter your last name">
+                </div>
+            </div>
+
+            <!-- Row 2: Email -->
+            <div class="input-group">
+                <label>Email *</label>
+                <input type="email" placeholder="enter your email" required>
+            </div>
+
+            <!-- Row 3: Password & Confirm Password -->
+            <div class="row">
+                <div class="input-group">
+                    <label>Password *</label>
+                    <input type="password" placeholder="enter your password" required>
+                </div>
+                <div class="input-group">
+                    <label>Confirm Password *</label>
+                    <input type="password" placeholder="enter your password again" required>
+                </div>
+            </div>
+
+            <!-- Row 4: Gender & Hobbies -->
+            <div class="row">
+                <div class="input-group">
+                    <label>Gender:</label>
+                    <div class="options">
+                        <input type="radio" name="gender" id="male"> <label for="male" class="inline-label">Male</label>
+                        <input type="radio" name="gender" id="female"> <label for="female" class="inline-label">Female</label>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Hobbies</label>
+                    <div class="options">
+                        <input type="checkbox" id="music"> <label for="music" class="inline-label">Music</label>
+                        <input type="checkbox" id="sports"> <label for="sports" class="inline-label">Sports</label>
+                        <input type="checkbox" id="travel"> <label for="travel" class="inline-label">Travel</label>
+                        <input type="checkbox" id="movies"> <label for="movies" class="inline-label">Movies</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 5: Source of Income & Income Slider -->
+            <div class="row">
+                <div class="input-group">
+                    <label>Source of Income</label>
+                    <select>
+                        <option>Employed</option>
+                        <option>Self-Employed</option>
+                        <option>Student</option>
+                        <option>Unemployed</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Income</label>
+                    <div class="range-container">
+                        <input type="range" min="0" max="100" value="20">
+                        <span class="badge">20K</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 6: Profile Picture & Age -->
+            <div class="row">
+                <div class="input-group">
+                    <label>Upload Profile Picture</label>
+                    <input type="file">
+                </div>
+                <div class="input-group">
+                    <label>Age</label>
+                    <input type="number" value="18">
+                </div>
+            </div>
+
+            <!-- Row 7: Bio -->
+            <div class="input-group">
+                <label>Bio</label>
+                <textarea rows="4"></textarea>
+            </div>
+
+            <!-- Footer with Create Button -->
+            <div class="form-footer">
+                <button type="submit" class="btn-create">Create</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
